@@ -323,3 +323,13 @@ Do not commit local datasets or experiment artifacts. Keep these ignored:
 - Python caches such as `__pycache__/` and `.pytest_cache/`
 - large local dataset directories such as `dataset/`, `data/`, and `datasets/`
 
+
+
+## EyePACS V1–V4 research
+
+The research contribution records healthy-only reconstruction and frozen feature anomaly ranking, followed by supervised metric learning and cross-entropy grading. It includes the earlier negative experiments, the fixed patient-level comparisons, the locked original-validation results, and the remaining DR0/DR1 separation problem.
+
+- [Research summary](docs/eyepacs_anomaly_research_summary.md)
+- [Representative aggregate results](docs/eyepacs_research_results.csv)
+- [Reproduction, private archive inputs and evaluation scope](docs/eyepacs_reproduction.md)
+

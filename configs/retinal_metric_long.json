@@ -1,0 +1,18 @@
+{
+  "base_config": "configs/retinal_metric_v3.json",
+  "partition_run": "v4_feasibility_20261201_01",
+  "cache_run": "v4_final_20261201_222412_247",
+  "views_per_batch": 40,
+  "updates": 10000,
+  "head_only_updates": 20,
+  "checkpoint_every": 1000,
+  "evaluate_at": [1200, 3000, 6000, 10000],
+  "head_lr": 0.0003,
+  "encoder_lr": 0.00003,
+  "schedule": {"kind": "cosine", "decay_start": 3000, "floor_ratio": 0.10},
+  "temperature": 0.10,
+  "loss_ema_decay": 0.95,
+  "monitor_every": 25,
+  "early_stopping": {"patience": 0, "min_update": 6000, "min_delta": 0.002},
+  "min_cuda_headroom_gib": 2.0
+}
