@@ -1,0 +1,26 @@
+{
+  "V15": {
+    "selected.pt": "e05fa8288874863819e24c2f8a4ef596549ee6da2035dd834d89a428405b16f8",
+    "probe.npz": "0d2dfb9a5d4d26f12755d8731560274683567d82f38bb6895925d12d278f41f0"
+  },
+  "V17-AUG": {
+    "selected.pt": "d41912eec29214f29ec84101808ce885ab83a9a8598e0f3016ec491118660677",
+    "probe.npz": "d30fc6a192ee2cc372847dafd514a2a8a1b87a9ac0f35d0f42e0d632c53f76b8"
+  },
+  "V17-BAL": {
+    "selected.pt": "8ab57231f8ae266ea5013cfb465496b8e908b00881a6bce831c642a5d97eb97f",
+    "probe.npz": "9f66cac99acd98c06fff0a1e888466dfebc55907c3b5c4847630e3e6bdd47a09"
+  },
+  "V18": {
+    "selected.pt": "5ffc1499679c68eb4edbe14f96d81a77ff9f913eb7d416f0deaec1c37c8b5cdc",
+    "probe.npz": "8f7792b0e7d32712fdf8acaabd0a8387fa27c687f4a807768225c06390bc8d74"
+  },
+  "V19-A": {
+    "selected.pt": "d2fb8b0342051c5cf73e5b09a8f5588755d05cced81de5dd5b1b8ea4b5547d25",
+    "probe.npz": "d96592b7d0a2dfdfac0517bd5d0a0ad6f31c3d9f03b84a6e6769c2174cce9bc9"
+  },
+  "V19-B": {
+    "selected.pt": "a3276343053fe4fe7b689eefc7b5dd360a343488b55a87fcce42acf011d77b23",
+    "probe.npz": "6ba4c0d7c94f814f519ef3991119acfea6d9175815329f0a5a0d7227e2abe7d2"
+  }
+}

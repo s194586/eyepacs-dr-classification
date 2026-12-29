@@ -7,6 +7,10 @@ Binary diabetic retinopathy classification on EyePACS fundus images:
 
 The current training pipeline uses a patient-level split, selectable transfer-learning models, and selectable preprocessing variants for comparing image preparation strategies.
 
+## Representation learning
+
+The [single-eye development study](docs/representation_learning/README.md) compares supervision, augmentation, sampling and backbones. Its primary endpoint is **referable DR (grade 2 or above)**. See the [reproduction guide](docs/representation_learning/reproduce.md) for aggregate plots and local inference with authorized weights.
+
 ## Project Structure
 
 - `scripts/train_transfer_learning.py` - main transfer-learning training script.

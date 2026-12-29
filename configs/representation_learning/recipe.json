@@ -1,0 +1,19 @@
+{
+  "seeds": [11042, 11099, 11137],
+  "updates": 3400,
+  "microbatch": 5,
+  "batch_grades": [6, 4, 5, 3, 2],
+  "balanced_grades": [4, 4, 4, 4, 4],
+  "encoder_lr": 0.00015,
+  "head_lr": 0.0004,
+  "weight_decay": 0.0001,
+  "clip_norm": 8.0,
+  "warmup": 120,
+  "horizon": 10000,
+  "supcon_weight": 0.15,
+  "temperature": 0.1,
+  "initialization_sha256": {
+    "efficientnet_b0": "7f5810bc96def8f7552d5b7e68d53c4786f81167d28291b21c0d90e1fca14934",
+    "convnext_tiny": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d"
+  }
+}
